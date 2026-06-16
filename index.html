@@ -3,236 +3,149 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Đào Đức Thịnh · Product Manager</title>
-<meta name="description" content="Portfolio của Đào Đức Thịnh — Product Manager với nền tảng Product Design, xây dựng sản phẩm AI trên iOS & Android." />
+<title>Đào Đức Thịnh — Product Manager &amp; Designer</title>
+<meta name="description" content="Đào Đức Thịnh — Product Manager với nền tảng Product Design. Xây dựng sản phẩm AI trên iOS & Android." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- background glow -->
-  <div class="bg-grid"></div>
-  <div class="glow glow-1"></div>
-  <div class="glow glow-2"></div>
-
   <!-- NAV -->
   <header class="nav" id="nav">
-    <a href="#hero" class="brand">ĐĐT<span>.</span></a>
-    <nav class="nav-links">
+    <a href="#hero" class="brand">Đào Đức Thịnh</a>
+    <nav class="nav-links" id="navLinks">
       <a href="#about">Giới thiệu</a>
-      <a href="#skills">Kỹ năng</a>
-      <a href="#experience">Kinh nghiệm</a>
-      <a href="#projects">Dự án</a>
-      <a href="#contact" class="nav-cta">Liên hệ</a>
+      <a href="#work">Dự án</a>
+      <a href="#approach">Cách làm việc</a>
+      <a href="#contact" class="pill">Liên hệ <span>↗</span></a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </header>
 
   <!-- HERO -->
   <section class="hero" id="hero">
-    <div class="hero-inner reveal">
-      <p class="eyebrow">👋 Xin chào, tôi là</p>
-      <h1>Đào Đức Thịnh</h1>
-      <h2 class="title">Product Manager <span class="sep">/</span> Product Designer</h2>
-      <p class="lead">
-        Xây dựng sản phẩm AI lấy người dùng làm trung tâm trên cả <strong>iOS &amp; Android</strong>.
-        Kết hợp tư duy thiết kế với chiến lược sản phẩm và ra quyết định dựa trên dữ liệu.
+    <div class="blur-orange"></div>
+    <div class="hero-inner">
+      <p class="greet"><span class="dot"></span><span id="greet">Xin chào!</span></p>
+      <h1 class="reveal">
+        Tôi là <span class="hl">Product Manager</span> với nền tảng thiết kế, xây dựng
+        <span class="hl">sản phẩm AI</span> trên iOS &amp; Android.
+      </h1>
+      <p class="hero-sub reveal">
+        Từ Product Designer đến Product Owner — tôi biến nhu cầu người dùng thành sản phẩm
+        có giá trị thực, qua tư duy thiết kế và quyết định dựa trên dữ liệu.
       </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">Xem dự án</a>
-        <a href="#contact" class="btn btn-ghost">Liên hệ</a>
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn-dark">Xem dự án <span>↗</span></a>
+        <a href="#contact" class="btn-line">Kết nối</a>
       </div>
-      <div class="hero-stats">
-        <div><b>2+</b><span>năm kinh nghiệm</span></div>
-        <div><b>iOS · Android</b><span>nền tảng sản phẩm</span></div>
-        <div><b>AI Products</b><span>lĩnh vực</span></div>
-      </div>
+    </div>
+    <div class="hero-services reveal">
+      <div><b>Product Management</b><span>Roadmap · PRD · Prioritization</span></div>
+      <div><b>Product Design</b><span>UI/UX · Prototype · Design System</span></div>
+      <div><b>User Research</b><span>Testing · A/B · Data Analysis</span></div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="section-head reveal">
-      <span class="num">01</span><h3>Giới thiệu</h3>
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Product Strategy</span><i>✦</i><span>iOS</span><i>✦</i><span>Android</span><i>✦</i>
+      <span>Figma</span><i>✦</i><span>Adobe XD</span><i>✦</i><span>Agile / Scrum</span><i>✦</i>
+      <span>A/B Testing</span><i>✦</i><span>Design System</span><i>✦</i><span>AI Products</span><i>✦</i>
+      <span>Product Strategy</span><i>✦</i><span>iOS</span><i>✦</i><span>Android</span><i>✦</i>
+      <span>Figma</span><i>✦</i><span>Adobe XD</span><i>✦</i><span>Agile / Scrum</span><i>✦</i>
+      <span>A/B Testing</span><i>✦</i><span>Design System</span><i>✦</i><span>AI Products</span><i>✦</i>
     </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>
-          Tôi là một <strong>Product Manager</strong> với nền tảng <strong>Product Design</strong>.
-          Hành trình của tôi bắt đầu từ thiết kế UI/UX, sau đó phát triển thành vai trò
-          <strong>Product Owner</strong> — sở hữu sản phẩm AI từ ý tưởng, roadmap, đến khi ra mắt
-          trên cả iOS và Android.
-        </p>
-        <p>
-          Tôi tin rằng sản phẩm tốt sinh ra từ sự giao thoa giữa <em>nhu cầu người dùng</em>,
-          <em>giá trị kinh doanh</em> và <em>khả năng kỹ thuật</em>. Nền tảng thiết kế giúp tôi
-          luôn giữ trải nghiệm người dùng làm kim chỉ nam, còn tư duy dữ liệu giúp tôi ra quyết định
-          khách quan.
-        </p>
-      </div>
-      <ul class="about-facts reveal">
-        <li><span>🎂</span> 13/08/2001 · Hà Nội</li>
-        <li><span>🎓</span> Kỹ thuật phần mềm — ĐH Công nghiệp Hà Nội</li>
-        <li><span>🏆</span> Giải Ba NCKH sinh viên (2022–2023)</li>
-        <li><span>📜</span> Google UX Design Certificate</li>
-      </ul>
+  </div>
+
+  <!-- ABOUT / STATEMENT -->
+  <section class="statement" id="about">
+    <p class="reveal">
+      Tôi tin một sản phẩm tốt sinh ra ở giao điểm của <em>nhu cầu người dùng</em>,
+      <em>giá trị kinh doanh</em> và <em>khả năng kỹ thuật</em>. Hành trình của tôi bắt đầu từ
+      thiết kế UI/UX và lớn lên thành vai trò sở hữu sản phẩm — đưa các ứng dụng AI ra thị trường
+      trên cả hai nền tảng.
+    </p>
+    <div class="stats">
+      <div class="reveal"><b>2+</b><span>năm kinh nghiệm</span></div>
+      <div class="reveal"><b>iOS · Android</b><span>nền tảng sản phẩm</span></div>
+      <div class="reveal"><b>AI</b><span>lĩnh vực trọng tâm</span></div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="section-head reveal">
-      <span class="num">02</span><h3>Kỹ năng</h3>
-    </div>
-    <div class="cards">
-      <div class="card reveal">
-        <div class="card-ic">🧭</div>
-        <h4>Quản lý sản phẩm</h4>
-        <ul>
-          <li>Product Roadmap &amp; Backlog</li>
-          <li>PRD, User Story, Spec</li>
-          <li>Prioritization</li>
-          <li>Agile / Scrum</li>
-          <li>Stakeholder &amp; Partner Management</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="card-ic">📊</div>
-        <h4>Nghiên cứu &amp; Dữ liệu</h4>
-        <ul>
-          <li>User Research, User Testing</li>
-          <li>Phân tích thị trường &amp; đối thủ</li>
-          <li>A/B Testing, Data Analysis</li>
-          <li>Metrics (Retention, Conversion)</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="card-ic">🎨</div>
-        <h4>Thiết kế</h4>
-        <ul>
-          <li>UI/UX, Wireframe, Prototype</li>
-          <li>Figma, Adobe XD</li>
-          <li>Photoshop, Illustrator</li>
-          <li>Design System</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="card-ic">⚙️</div>
-        <h4>Công nghệ</h4>
-        <ul>
-          <li>iOS &amp; Android product</li>
-          <li>HTML, CSS, JS (cơ bản)</li>
-          <li>C/C++, Python (cơ bản)</li>
-          <li>Tiếng Anh: đọc tài liệu</li>
-        </ul>
-      </div>
+  <!-- AWARDS / CREDENTIALS -->
+  <section class="awards">
+    <div class="awards-head reveal"><span>★</span> Chứng chỉ &amp; Giải thưởng</div>
+    <div class="award-grid">
+      <div class="award reveal"><b>Giải Ba</b><span>NCKH Sinh viên · 2022–2023</span></div>
+      <div class="award reveal"><b>Google UX Design</b><span>Professional Certificate · 2023</span></div>
+      <div class="award reveal"><b>UX Research</b><span>Coursera · 2023</span></div>
+      <div class="award reveal"><b>UI/UX Design</b><span>ITplus · 2022</span></div>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="section-head reveal">
-      <span class="num">03</span><h3>Kinh nghiệm</h3>
+  <!-- WORK / PROJECTS -->
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2 class="reveal">Dự án nổi bật</h2>
+      <a href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener" class="all-link reveal">Toàn bộ trên Behance ↗</a>
     </div>
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-dot"></div>
-        <div class="tl-body">
-          <div class="tl-top"><h4>Product Owner</h4><span class="tl-date">2025 – Nay</span></div>
-          <p class="tl-org">Apero Technologies Group</p>
-          <ul>
-            <li>Sở hữu sản phẩm AI trên cả iOS và Android: xây dựng &amp; quản lý roadmap, backlog, ưu tiên tính năng theo giá trị kinh doanh và nhu cầu người dùng.</li>
-            <li>Viết PRD, user story, spec; phối hợp team Dev, AI và Design theo Agile/Scrum.</li>
-            <li>Định nghĩa &amp; theo dõi metrics (retention, conversion), chạy A/B testing để ra quyết định.</li>
-            <li>Hợp tác team Publishing tìm kiếm &amp; phát triển sản phẩm tiềm năng, xây quy trình với đối tác.</li>
-          </ul>
-        </div>
+
+    <a class="project reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
+      <div class="cover c1"><span class="cover-tag">AI · Mobile</span></div>
+      <div class="proj-meta">
+        <div class="proj-title"><h3>Sản phẩm AI đa nền tảng</h3><span class="year">2024 — Nay</span></div>
+        <p class="role">Product Owner / Product Designer · Apero Technologies Group</p>
+        <p class="desc">Sở hữu & thiết kế các ứng dụng AI trên iOS và Android — từ nghiên cứu thị trường, roadmap, PRD đến A/B testing và ra mắt.</p>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-dot"></div>
-        <div class="tl-body">
-          <div class="tl-top"><h4>Product Designer</h4><span class="tl-date">04/2024 – 2025</span></div>
-          <p class="tl-org">Apero Technologies Group</p>
-          <ul>
-            <li>Nghiên cứu thị trường, xu hướng &amp; phân tích đối thủ; đề xuất tính năng tạo lợi thế cạnh tranh.</li>
-            <li>Thiết kế UI/UX cho các sản phẩm ứng dụng AI, đảm bảo thân thiện &amp; trực quan.</li>
-            <li>Khảo sát, A/B testing và phân tích dữ liệu để tối ưu thiết kế.</li>
-            <li>Xây dựng hệ thống Design System cho sản phẩm.</li>
-          </ul>
-        </div>
+    </a>
+
+    <a class="project reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
+      <div class="cover c2"><span class="cover-tag">UX · Enterprise</span></div>
+      <div class="proj-meta">
+        <div class="proj-title"><h3>Hệ thống quản lý kho QR</h3><span class="year">2023 — 2024</span></div>
+        <p class="role">UX/UI Designer · MIRAWAY</p>
+        <p class="desc">Thiết kế UX/UI cho hệ thống xuất nhập kho tích hợp QR code: quét & tạo mã, chống giả, bảo hành, cùng website giới thiệu.</p>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-dot"></div>
-        <div class="tl-body">
-          <div class="tl-top"><h4>UX/UI Designer</h4><span class="tl-date">07/2023 – 04/2024</span></div>
-          <p class="tl-org">CTCP MIRAWAY Giải pháp Công nghệ</p>
-          <ul>
-            <li>Thiết kế UI/UX cho hệ thống quản lý xuất nhập kho tích hợp QR code.</li>
-            <li>Wireframe &amp; prototype cho ứng dụng quét/tạo mã QR, chống giả, bảo hành.</li>
-            <li>Thiết kế website giới thiệu công ty &amp; sản phẩm.</li>
-          </ul>
-        </div>
+    </a>
+
+    <a class="project reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
+      <div class="cover c3"><span class="cover-tag">Game · Design</span></div>
+      <div class="proj-meta">
+        <div class="proj-title"><h3>Game Design</h3><span class="year">2022 — 2023</span></div>
+        <p class="role">Thực tập sinh · Gameloft Vietnam</p>
+        <p class="desc">Thiết kế giao diện, icon, nhân vật và xây dựng game bằng ngôn ngữ C trong kỳ thực tập.</p>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-dot"></div>
-        <div class="tl-body">
-          <div class="tl-top"><h4>Thực tập sinh</h4><span class="tl-date">12/2022 – 04/2023</span></div>
-          <p class="tl-org">Gameloft Vietnam</p>
-          <ul>
-            <li>Thiết kế giao diện, icon, nhân vật, hình ảnh trong game.</li>
-            <li>Xây dựng game bằng ngôn ngữ C.</li>
-          </ul>
-        </div>
-      </div>
+    </a>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="approach" id="approach">
+    <h2 class="reveal">Cách tôi làm việc</h2>
+    <div class="appr-grid">
+      <div class="appr reveal"><span class="n">01</span><h4>Bắt đầu từ người dùng</h4><p>Mọi quyết định bắt nguồn từ nghiên cứu và thấu hiểu nhu cầu thực của người dùng.</p></div>
+      <div class="appr reveal"><span class="n">02</span><h4>Quyết định bằng dữ liệu</h4><p>A/B testing và theo dõi metrics (retention, conversion) để xác thực giả thuyết.</p></div>
+      <div class="appr reveal"><span class="n">03</span><h4>Hợp tác đa nhóm</h4><p>Làm việc nhịp nhàng với Dev, AI, Design theo Agile/Scrum để giao sản phẩm đúng hẹn.</p></div>
+      <div class="appr reveal"><span class="n">04</span><h4>Tư duy thiết kế</h4><p>Nền tảng thiết kế giúp tôi giữ trải nghiệm tinh gọn và nhất quán qua Design System.</p></div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <div class="section-head reveal">
-      <span class="num">04</span><h3>Dự án &amp; Portfolio</h3>
+  <!-- CONTACT / FOOTER -->
+  <footer class="contact" id="contact">
+    <div class="blur-orange b2"></div>
+    <p class="c-eyebrow reveal">Sẵn sàng cho dự án tiếp theo</p>
+    <h2 class="reveal">Cùng tạo ra<br>sản phẩm tuyệt vời.</h2>
+    <div class="c-links reveal">
+      <a href="mailto:thinhdao1308@gmail.com">✉ thinhdao1308@gmail.com</a>
+      <a href="tel:0949368426">✆ 0949 368 426</a>
+      <a href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">🔗 Behance ↗</a>
     </div>
-    <div class="proj-grid">
-      <a class="proj reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
-        <div class="proj-tag">AI · Mobile</div>
-        <h4>Sản phẩm AI (iOS &amp; Android)</h4>
-        <p>Sở hữu & thiết kế các ứng dụng AI đa nền tảng tại Apero — từ nghiên cứu, roadmap đến ra mắt.</p>
-        <span class="proj-link">Xem trên Behance →</span>
-      </a>
-      <a class="proj reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
-        <div class="proj-tag">UX · QR System</div>
-        <h4>Hệ thống quản lý kho QR</h4>
-        <p>Thiết kế UX/UI cho hệ thống xuất nhập kho tích hợp QR code: quét, tạo mã, chống giả, bảo hành.</p>
-        <span class="proj-link">Xem trên Behance →</span>
-      </a>
-      <a class="proj reveal" href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener">
-        <div class="proj-tag">Game · Design</div>
-        <h4>Game Design @ Gameloft</h4>
-        <p>Thiết kế giao diện, nhân vật, icon và xây dựng game bằng ngôn ngữ C trong kỳ thực tập.</p>
-        <span class="proj-link">Xem trên Behance →</span>
-      </a>
+    <div class="c-foot">
+      <span>© <span id="year"></span> Đào Đức Thịnh</span>
+      <span>Hà Nội, Việt Nam</span>
     </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section contact" id="contact">
-    <div class="section-head reveal">
-      <span class="num">05</span><h3>Liên hệ</h3>
-    </div>
-    <div class="contact-inner reveal">
-      <h2>Cùng tạo ra sản phẩm tuyệt vời?</h2>
-      <p>Tôi luôn sẵn sàng cho những cơ hội và dự án thú vị. Hãy kết nối nhé!</p>
-      <div class="contact-links">
-        <a href="mailto:thinhdao1308@gmail.com"><span>✉</span> thinhdao1308@gmail.com</a>
-        <a href="tel:0949368426"><span>✆</span> 0949 368 426</a>
-        <a href="https://www.behance.net/thinhdao5" target="_blank" rel="noopener"><span>🔗</span> Behance</a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <p>© <span id="year"></span> Đào Đức Thịnh · Built with ❤️</p>
   </footer>
 
   <script src="script.js"></script>
